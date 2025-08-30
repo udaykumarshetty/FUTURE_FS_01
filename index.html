@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Personal Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide-react@latest/dist/lucide-react.js"></script>
+    <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">John Doe</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="nav-link text-gray-300 hover:text-sky-400 transition-colors duration-300 active" data-page="home">Home</a>
+                <a href="#about" class="nav-link text-gray-300 hover:text-sky-400 transition-colors duration-300" data-page="about">About</a>
+                <a href="#projects" class="nav-link text-gray-300 hover:text-sky-400 transition-colors duration-300" data-page="projects">Projects</a>
+                <a href="#achievements" class="nav-link text-gray-300 hover:text-sky-400 transition-colors duration-300" data-page="achievements">Achievements</a>
+                <a href="#contact" class="nav-link text-gray-300 hover:text-sky-400 transition-colors duration-300" data-page="contact">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 flex flex-col space-y-4">
+            <a href="#home" class="nav-link-mobile text-gray-300 hover:text-sky-400" data-page="home">Home</a>
+            <a href="#about" class="nav-link-mobile text-gray-300 hover:text-sky-400" data-page="about">About</a>
+            <a href="#projects" class="nav-link-mobile text-gray-300 hover:text-sky-400" data-page="projects">Projects</a>
+            <a href="#achievements" class="nav-link-mobile text-gray-300 hover:text-sky-400" data-page="achievements">Achievements</a>
+            <a href="#contact" class="nav-link-mobile text-gray-300 hover:text-sky-400" data-page="contact">Contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <!-- Home Section -->
+        <section id="home" class="page-section min-h-[calc(100vh-150px)] flex flex-col justify-center items-center text-center">
+            <img src="https://placehold.co/150x150/38bdf8/111827?text=JD" alt="John Doe" class="rounded-full w-40 h-40 mb-6 border-4 border-gray-700 shadow-lg">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Hi, I'm John Doe</h1>
+            <p class="text-xl md:text-2xl text-sky-400 mb-8">
+                I'm a <span id="typing-effect"></span><span class="typed-cursor"></span>
+            </p>
+            <p class="max-w-3xl text-lg text-gray-400">
+                I build beautiful, responsive, and user-friendly websites and applications. Welcome to my personal corner of the internet.
+            </p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <img src="https://placehold.co/400x400/1f2937/d1d5db?text=Portrait" alt="About John Doe" class="rounded-lg shadow-2xl w-full">
+                </div>
+                <div class="md:w-2/3">
+                    <p class="text-lg mb-6">
+                        Hello! I'm a passionate Full Stack Developer with a love for creating innovative digital solutions. My journey in tech started with a simple "Hello, World!" and has since grown into a full-fledged passion for building scalable and efficient applications.
+                    </p>
+                    <p class="text-lg mb-8">
+                        I specialize in both front-end and back-end development, turning complex problems into elegant, user-centric designs. When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying a cup of coffee.
+                    </p>
+                    <h3 class="text-2xl font-semibold text-white mb-4">My Skills</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <!-- Add your skills here -->
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">HTML5</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">CSS3 & Tailwind</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">JavaScript (ES6+)</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">React & Next.js</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">Node.js & Express</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">Python & Django</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">SQL & MongoDB</span>
+                        <span class="bg-gray-700 text-sky-300 py-2 px-4 rounded-full text-sm font-medium">Git & GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="page-section">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Replace with your project details -->
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/1d4ed8/ffffff?text=E-commerce" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-400 mb-4">A feature-rich online shopping platform built with React, Node.js, and MongoDB, featuring payment gateway integration.</p>
+                        <a href="#" class="text-sky-400 hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/166534/ffffff?text=Task+Manager" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Task Management App</h3>
+                        <p class="text-gray-400 mb-4">A collaborative task management tool with real-time updates using WebSockets, Next.js, and PostgreSQL.</p>
+                        <a href="#" class="text-sky-400 hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/7e22ce/ffffff?text=Portfolio" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-white mb-2">Data Visualization Dashboard</h3>
+                        <p class="text-gray-400 mb-4">An interactive dashboard for visualizing complex datasets using D3.js and Python (Flask) for the backend API.</p>
+                        <a href="#" class="text-sky-400 hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Achievements Section -->
+        <section id="achievements" class="page-section">
+            <h2 class="text-4xl font-bold text-center text-white mb-12">Achievements</h2>
+            <div class="max-w-3xl mx-auto">
+                <div class="border-l-2 border-sky-500 pl-8 space-y-10">
+                    <!-- Replace with your achievements -->
+                    <div class="relative">
+                        <div class="absolute -left-[42px] top-1 h-5 w-5 bg-sky-500 rounded-full"></div>
+                        <h3 class="text-xl font-semibold text-white">Hackathon Winner - CodeFest 2024</h3>
+                        <p class="text-gray-400 mt-1">First place for developing an innovative solution for urban mobility. Our team built a real-time transit tracking app in 36 hours.</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[42px] top-1 h-5 w-5 bg-sky-500 rounded-full"></div>
+                        <h3 class="text-xl font-semibold text-white">Published Technical Article on Medium</h3>
+                        <p class="text-gray-400 mt-1">Authored a popular article on "Advanced State Management in React" which garnered over 50k views and was featured in a major tech newsletter.</p>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-[42px] top-1 h-5 w-5 bg-sky-500 rounded-full"></div>
+                        <h3 class="text-xl font-semibold text-white">Dean's List - University of Technology</h3>
+                        <p class="text-gray-400 mt-1">Consistently maintained a GPA above 3.8, earning a spot on the Dean's List for all eight semesters of my Computer Science degree.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <h2 class="text-4xl font-bold text-center text-white mb-4">Get In Touch</h2>
+            <p class="text-center text-lg text-gray-400 max-w-2xl mx-auto mb-12">
+                I'm currently open to new opportunities and collaborations. If you have a project in mind or just want to say hi, feel free to reach out!
+            </p>
+            <div class="max-w-lg mx-auto bg-gray-800 p-8 rounded-lg shadow-2xl">
+                <!-- Replace with your form handling logic (e.g., Formspree, Netlify Forms) -->
+                <form action="#" method="POST">
+                    <div class="mb-5">
+                        <label for="name" class="block mb-2 text-sm font-medium text-gray-300">Your Name</label>
+                        <input type="text" id="name" name="name" class="w-full bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-sky-500 focus:border-sky-500 p-2.5" placeholder="John Doe" required>
+                    </div>
+                    <div class="mb-5">
+                        <label for="email" class="block mb-2 text-sm font-medium text-gray-300">Your Email</label>
+                        <input type="email" id="email" name="email" class="w-full bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-sky-500 focus:border-sky-500 p-2.5" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-5">
+                        <label for="message" class="block mb-2 text-sm font-medium text-gray-300">Your Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full bg-gray-700 border border-gray-600 text-white text-sm rounded-lg focus:ring-sky-500 focus:border-sky-500 p-2.5" placeholder="Let's build something amazing..." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full text-white bg-sky-600 hover:bg-sky-700 focus:ring-4 focus:outline-none focus:ring-sky-800 font-medium rounded-lg text-sm px-5 py-3 text-center transition-colors duration-300">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 2025 John Doe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
